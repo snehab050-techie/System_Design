@@ -201,4 +201,20 @@ Purpose: Requests the JVM to print a thread dump.
 Important: kill -3 is not the same as killing or terminating the application. For a standard JVM, signal 3 (SIGQUIT) triggers a thread dump. 
 The dump typically goes to the JVM's standard output, which in a production setup may be redirected to application logs or a service log.
 
+3. jcmd
 
+This is another way to request a thread dump from a Java application
+
+jcmd 12567 Thread.print
+
+To save it:
+jcmd 12567 Thread.print > thread_dump.txt
+
+jstack, jcmd and kill -3 are commonly used Java troubleshooting tools. Availability and permissions depend on the Java version and server setup
+
+Q. Your Java application is slow. How would you investigate it using Linux commands?
+
+Simple interview answer:
+First, I check CPU and memory usage using top and free -m. I check disk space using df -h. 
+I identify the Java process using ps -ef | grep java. I check whether the application port is listening using ss -tulnp. 
+I examine application logs using tail and grep to identify errors. If the application is stuck or slow, I capture a thread dump using jstack or kill -3 for further analysis.
