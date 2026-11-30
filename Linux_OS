@@ -53,6 +53,9 @@ Press Ctrl + C to stop.
 Imagine a user reports that an API is failing.
 We can execute this command and observe new log entries as requests are processed.
 
+To search for errors while continuously monitoring:
+tail -f application.log | grep "ERROR"
+
 3. grep
 
 > Searches for a particular word or pattern.
@@ -165,3 +168,37 @@ tcp LISTEN 0 100 0.0.0.0:8080 0.0.0.0:* users:(("java",pid=12567))
 Meaning: Java process 12567 is listening on port 8080.
 
 Production scenario: If an application is not accessible, I check whether the application is listening on its expected port.
+
+E. Java thread dump commands
+------------------------------
+
+A thread dump is a snapshot of all threads running inside a Java application at a particular moment.
+
+It helps us investigate:
+- Application hangs.
+- Slow application responses.
+- Deadlocks.
+- Threads stuck waiting.
+- High CPU caused by a particular thread.
+
+1. Command: jstack
+
+Example:
+
+jstack 12567
+
+Generates a thread dump of the Java process with PID 12567 and prints it to the terminal.
+
+To save the thread dump to a file:
+jstack 12567 > thread_dump.txt
+
+2. kill -3
+
+kill -3 12567
+
+Purpose: Requests the JVM to print a thread dump.
+
+Important: kill -3 is not the same as killing or terminating the application. For a standard JVM, signal 3 (SIGQUIT) triggers a thread dump. 
+The dump typically goes to the JVM's standard output, which in a production setup may be redirected to application logs or a service log.
+
+
