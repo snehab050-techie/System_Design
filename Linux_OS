@@ -98,6 +98,9 @@ C. Process and server monitoring commands
 5. df -h	
 > Check disk space
 
+Disk space is where files, logs, application files and other data are stored.
+Production scenario: If a server is not able to write logs or files, I check df -h to see whether the disk is full.
+
 6. du -sh *	
 > Check directory sizes
 
