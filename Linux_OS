@@ -92,6 +92,8 @@ C. Process and server monitoring commands
 3. top 
 > Monitor CPU and memory usage
 
+If CPU usage is high: We identify which process is consuming CPU using top
+
 4. free -h	
 > Check memory utilization
 
@@ -106,6 +108,19 @@ Production scenario: If a server is not able to write logs or files, I check df 
 
 7. uptime	
 > Check system uptime and load
+
+Shows how long the server has been running and the load average.
+
+Example: 
+15:30:10 up 20 days, 3 users, load average: 5.20, 4.80, 3.50
+
+The load average shows the average system load over:
+- 1 minute
+- 5 minutes
+- 15 minutes
+
+If the load average is consistently high compared with the number of CPU cores, it may indicate that the system is under heavy load.
+
 
 8. kill PID	
 > Send termination signal to a process
