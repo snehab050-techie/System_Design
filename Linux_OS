@@ -17,7 +17,7 @@ As an engineer, we use Linux commands to:
 A. Basic Linux commands
 -------------------------
 pwd - Show current directory > pwd
-ls  -	List files > ls -l
+ls  -	List files > ls -l OR ls -lh
 cd  - Change directory > cd /opt/jboss
 mkdir - 	Create directory > mkdir logs
 touch -	Create empty file	touch > test.txt
@@ -34,8 +34,12 @@ B. Most important: Log troubleshooting commands
 1. tail
 
 > Displays the last lines of a file.
+
 > tail -100 server.log
 Displays the last 100 lines.
+
+> tail server.log
+Displays the last 10 lines of a file by default
 
 2. tail -f
 
