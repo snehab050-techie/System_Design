@@ -46,6 +46,10 @@ Displays the last 10 lines of a file by default
 > Continuously monitors a log file.
 > tail -f server.log
 
+Purpose: Continuously monitors a log file as new lines are written.
+Production scenario: During deployment, I use tail -f to monitor application logs and check for errors or successful startup messages.
+Press Ctrl + C to stop.
+
 Imagine a user reports that an API is failing.
 We can execute this command and observe new log entries as requests are processed.
 
