@@ -92,3 +92,23 @@ Single failure impact	   -   A serious issue can affect the entire application
 Important: Monolithic architecture is not bad. It is often simpler and perfectly suitable for small applications.
 
 But for large applications, managing everything together can become difficult.
+
+3. Now, what are Microservices?
+Here's the solution!
+
+Instead of developing everything inside one application, we divide the application into multiple small, independent applications.
+
+Each application handles one specific business functionality.
+
+These applications are called Microservices.
+
+For example:
+
+Imagine dividing our shopping application like this:
+- User Service handles user-related operations.
+- Product Service handles product-related operations.
+- Order Service handles order-related operations.
+- Payment Service handles payment-related operations.
+Each service can be developed, tested, deployed and scaled independently.
+
+That's the main idea behind Microservices!
