@@ -158,3 +158,12 @@ Internal method calls between modules	   |  APIs or messaging between services
 Remember this simple difference:
 Monolithic = One big application.
 Microservices = Multiple small independent applications working together.
+
+----------------
+
+What are Microservices?"
+
+Microservices is an architectural style where we divide a large application into small, independent services.
+Each service handles a specific business functionality, such as User, Order or Payment.
+Each service can be developed, deployed and scaled independently. These services communicate with each other using REST APIs or messaging systems like Kafka.
+We commonly use Spring Boot to develop microservices.
