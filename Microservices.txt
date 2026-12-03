@@ -112,3 +112,49 @@ Imagine dividing our shopping application like this:
 Each service can be developed, tested, deployed and scaled independently.
 
 That's the main idea behind Microservices!
+
+4. How do these Microservices communicate?
+Suppose a customer places an order.
+
+What should happen?
+1. User logs in.
+2. Customer selects a product.
+3. Order Service creates an order.
+4. Order Service communicates with Payment Service.
+5. Payment Service processes the payment.
+6. Order status gets updated.
+But wait!
+
+If these are separate Spring Boot applications, how does Order Service communicate with Payment Service?
+
+They communicate using APIs or messaging systems.
+
+Example: Placing an order
+1. Customer
+   Clicks Place Order.
+
+2. Order Service
+   Receives the request through a REST API.
+
+3. Payment Service
+   Order Service sends a request to process payment.
+
+4. Payment Service
+   Processes payment and returns the result.
+
+5. Order Service
+   Updates the order status based on the result.
+
+5. Monolithic vs Microservices
+
+   Monolithic	                           |       Microservices
+Single application	                     |   Multiple applications
+Usually deployed together	               |  Independently deployed
+Often shared database	                   |  Each service owns its data
+Scaling the whole application is common	 |  Scale individual services
+Simpler to start	                       |  More complex to manage
+Internal method calls between modules	   |  APIs or messaging between services
+
+Remember this simple difference:
+Monolithic = One big application.
+Microservices = Multiple small independent applications working together.
