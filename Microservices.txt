@@ -1,0 +1,47 @@
+1) Foundation – Understand Microservices
+- What are Microservices?
+- Why were they introduced?
+- Monolithic vs Microservices
+- Real-world examples
+
+2) Microservices Architecture
+- How microservices work together
+- API Gateway
+- Service Discovery
+- Load Balancing
+- Centralized Configuration
+
+3) Communication between Services
+- Synchronous communication (REST API)
+- Asynchronous communication
+- Kafka and RabbitMQ
+- Feign Client / WebClient / RestTemplate
+
+4) Spring Boot Microservices Development
+- Creating independent Spring Boot services
+- Service-to-service communication
+- DTOs and REST APIs
+- Database per service
+- Inter-service data sharing
+
+5) Important Microservices Concepts
+- Circuit Breaker
+- Retry mechanism
+- Timeout
+- Fault Tolerance
+- Distributed Transactions
+- Saga Pattern
+
+6) Deployment and Production Support
+- Docker
+- Kubernetes
+- CI/CD
+- Logs, Metrics and Distributed Tracing
+- Health checks
+- Monitoring and troubleshooting
+
+7) Interview Preparation
+- Real-time scenarios
+- Frequently asked questions
+- Architecture explanations
+- Production issues and solutions
