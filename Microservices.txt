@@ -45,3 +45,50 @@
 - Frequently asked questions
 - Architecture explanations
 - Production issues and solutions
+
+LESSON 1: What are Microservices?
+------------------------------------
+
+1. First, understand a real-world example
+
+Imagine you're building an Amazon-like shopping application.
+What features would the application have?
+
+It would have:
+1. User Registration and Login
+2. Product Management
+3. Shopping Cart
+4. Order Management
+5. Payment
+6. Delivery
+Now, imagine building all these features in one Spring Boot application.
+
+All modules are packaged and deployed together as one application.
+
+This is called a Monolithic Architecture.
+
+In simple words:
+
+A monolithic application is an application where all the functionalities are developed and maintained inside one application.
+
+2. What problems can happen with Monolithic Architecture?
+Imagine the Payment module has a small bug.
+
+What happens?
+- You fix the Payment module.
+- You build the entire application again.
+- You test the application.
+- You deploy the entire application again.
+Even though you changed only Payment, the whole application needs to be deployed.
+
+Other problems can include:
+Problem	                        Simple explanation
+Difficult maintenance	   -   Application becomes very large
+Deployment risk	         -   Small changes can affect other modules
+Scaling issues	         -   You may need to scale the entire application even if only one module has high traffic
+Technology limitation	   -   All modules generally share the same technology stack
+Single failure impact	   -   A serious issue can affect the entire application
+
+Important: Monolithic architecture is not bad. It is often simpler and perfectly suitable for small applications.
+
+But for large applications, managing everything together can become difficult.
