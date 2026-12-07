@@ -1,4 +1,15 @@
+1) Foundation – Understand Microservices
+- What are Microservices?
+- Why were they introduced?
+- Monolithic vs Microservices
+- Real-world examples
 
+2) Microservices Architecture
+- How microservices work together
+- API Gateway
+- Service Discovery
+- Load Balancing
+- Centralized Configuration
 
 3) Communication between Services
 - Synchronous communication (REST API)
