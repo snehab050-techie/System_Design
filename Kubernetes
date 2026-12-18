@@ -4,6 +4,11 @@ OR - Kubernetes is a open-source container orchestration platform developed by G
 
 Kuberenetes automates deployments, scaling and manages containerized applications.
 
+- In simple words - Kubernetes is used to managed containerized applications
+- When applications moved from Monolithic Architecture to Microservices, they started using containers and when application size grew, they started using n number of containers
+- Initially managing these containers(an isolated env which containes required resources for running our application) was difficult through manual configutaions and manual tasks.
+- So kuberenetes was introduced to automate the management, deployments and scaling etc.
+
 Imagine we have developed a Java Spring Boot application. We deploy it on a server, and users start accessing it.
 
 Now imagine:
