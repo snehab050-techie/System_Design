@@ -1,5 +1,9 @@
 Kubernetes is a container orchestration tool.
 
+OR - Kubernetes is a open-source container orchestration platform developed by Google and was released in 2014.
+
+Kuberenetes automates deployments, scaling and manages containerized applications.
+
 Imagine we have developed a Java Spring Boot application. We deploy it on a server, and users start accessing it.
 
 Now imagine:
