@@ -1,3 +1,6 @@
+Kubernetes / k8s
+--------------------
+
 Kubernetes is a container orchestration tool.
 
 OR - Kubernetes is a open-source container orchestration platform developed by Google and was released in 2014.
@@ -18,6 +21,15 @@ Two important components of Kubernetes
 
 1) Master (Control Plane)
 2) Slaves (Worker Nodes)
+
+Advantages
+---------
+
+1) Ensures zero downtime (app will run 365 days - 24 x 7)
+2) Restarting failed services
+3) Load balancing - as per high or low traffic
+4) Automate scaling & deployments
+5) Rollouts and Rollback
 
 Imagine we have developed a Java Spring Boot application. We deploy it on a server, and users start accessing it.
 
