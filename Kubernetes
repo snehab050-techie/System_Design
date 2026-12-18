@@ -9,6 +9,16 @@ Kuberenetes automates deployments, scaling and manages containerized application
 - Initially managing these containers(an isolated env which containes required resources for running our application) was difficult through manual configutaions and manual tasks.
 - So kuberenetes was introduced to automate the management, deployments and scaling etc.
 
+Whenever we setup kubernetes in our infrastructure or envinroonment, a kubernetes cluster will be created.
+
+- A cluster containes multiple nodes ( Node -> Pod -> multiple containers)
+
+Two important components of Kubernetes
+--------------
+
+1) Master (Control Plane)
+2) Slaves (Worker Nodes)
+
 Imagine we have developed a Java Spring Boot application. We deploy it on a server, and users start accessing it.
 
 Now imagine:
