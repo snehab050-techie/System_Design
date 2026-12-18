@@ -19,8 +19,8 @@ Whenever we setup kubernetes in our infrastructure or envinroonment, a kubernete
 Two important components of Kubernetes
 --------------
 
-1) Master (Control Plane)
-2) Slaves (Worker Nodes)
+1) Master (Control Plane) - Controls Worker Nodes through API Server
+2) Slaves (Worker Nodes) - Managing and running or applications
 
 Advantages
 ---------
@@ -30,6 +30,11 @@ Advantages
 3) Load balancing - as per high or low traffic
 4) Automate scaling & deployments
 5) Rollouts and Rollback
+
+Kubernetes Cluster -> contains multiple Nodes
+Node -> contains multiple containers
+Pod -> An isolated environment for containers inside Node, with shared resources -> a pod contains multiple containers
+Container -> A packaged env or container with resources, config, env needed to run our application
 
 Imagine we have developed a Java Spring Boot application. We deploy it on a server, and users start accessing it.
 
